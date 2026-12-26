@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ronaldorp",
+  "version": "${version}",
+  "name": "RONALDO RP",
+  "description": "CR7-themed resource pack companion menu for Minecraft 1.21.4.",
+  "authors": ["RONALDO RP Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.ronaldorp.client.RonaldoRpClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
